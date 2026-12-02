@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.4.3
+- Updated for Retail patch 12.1.7.
+
 ## 1.4.2
 - Fixed: ID searches with a kind prefix like `item 19019` or `#19019` now return faster and show an accurate match count.
 - Fixed: typing only spaces in the search bar no longer opens an empty "No matches" dropdown, and clearing saved names lets refused lookups retry right away.

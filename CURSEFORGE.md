@@ -58,7 +58,7 @@ Unofficial companion for All The Things, made with the ATT author's blessing. No
 
 This addon was made with AI.
 
-**Feedback and bug reports are welcome** in the comments.
+**Feedback, suggestions, and bug reports are welcome** in the comments or by sending me a message on Discord.
 ```
 ---
 
@@ -66,17 +66,17 @@ This addon was made with AI.
 
 ## B. Upload File form
 
-**File:** `dist\ATT-Search-1.4.2.zip`
+**File:** `dist\ATT-Search-1.4.3.zip`
 
 **Display name**
 ```
-ATT-Search 1.4.2
+ATT-Search 1.4.3
 ```
 
 **Release type:** `Release`
 
 **Game versions:** tick every version listed for each of these (ATT supports them all):
-- Retail: `12.1.0` and `12.1.5`
+- Retail: `12.1.0`, `12.1.5` and `12.1.7`
 - MoP Classic: `5.5.x`
 - Cata Classic: `4.4.x`
 - Wrath Classic: `3.4.x`
@@ -86,6 +86,9 @@ ATT-Search 1.4.2
 
 **Changelog** (paste only the newest part; paste older parts too if they never went up)
 ```markdown
+1.4.3
+- Updated for Retail patch 12.1.7.
+
 1.4.2
 - Fixed: ID searches with a kind prefix like `item 19019` or `#19019` now return faster and show an accurate match count.
 - Fixed: typing only spaces in the search bar no longer opens an empty "No matches" dropdown, and clearing saved names lets refused lookups retry right away.

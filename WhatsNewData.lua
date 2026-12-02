@@ -2,10 +2,13 @@
 ArchdudeWhatsNew:Register("ATT-Search", {
 	title = "ATT-Search",
 	icon = "Interface\\Icons\\INV_Misc_Spyglass_03",
-	version = "1.4.2",
+	version = "1.4.3",
 	seen = "ATTSearchWhatsNew",
 	saved = { "ATTSearchDB", "ATTSearchSettings" },
 	changes = {
+		{ "1.4.3",
+			"Updated for Retail patch 12.1.7.",
+		},
 		{ "1.4.2",
 			"Fixed: ID searches with a kind prefix like |cffffd100item 19019|r or |cffffd100#19019|r now return faster and show an accurate match count.",
 			"Fixed: typing only spaces in the search bar no longer opens an empty \"No matches\" dropdown, and clearing saved names lets refused lookups retry right away.",
@@ -44,10 +47,6 @@ ArchdudeWhatsNew:Register("ATT-Search", {
 		},
 		{ "1.2.3",
 			"Fixed the highlighted result jumping back to the top of the list while you moved through it with the arrow keys or Tab. While names are still loading, the results refresh every few seconds; the highlight now stays on the same result, in the same spot, instead of resetting.",
-		},
-		{ "1.2.2",
-			"The options page scrolls when it doesn't fit (a small settings window, or a long status), instead of running off the bottom. It uses the same thin scroll bar as the game's own settings, shown only when needed.",
-			"Bigger text: nothing is smaller than the game's normal text size anymore. That includes the options page descriptions, the result paths and checkmarks, and the footer under the results. Result rows are a little taller to fit.",
 		},
 	},
 })
