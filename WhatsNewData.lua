@@ -2,10 +2,13 @@
 ArchdudeWhatsNew:Register("ATT-Search", {
 	title = "ATT-Search",
 	icon = "Interface\\Icons\\INV_Misc_Spyglass_03",
-	version = "1.4.3",
+	version = "1.4.4",
 	seen = "ATTSearchWhatsNew",
 	saved = { "ATTSearchDB", "ATTSearchSettings" },
 	changes = {
+		{ "1.4.4",
+			"Removed the key binding to avoid a game bug that caused an |cffffd100ADDON_ACTION_FORBIDDEN|r error when scrolling through the Keybindings menu. Use |cffffd100/atts|r or click the search bar instead.",
+		},
 		{ "1.4.3",
 			"Updated for Retail patch 12.1.7.",
 		},
@@ -44,9 +47,6 @@ ArchdudeWhatsNew:Register("ATT-Search", {
 			"Fixed \"not loaded yet\" getting stuck at the same number with Load all item names on. Items the game has no data for (usually ones removed from the game) waited forever; they're now skipped, and |cffffd100/atts status|r shows how many. Items the server didn't answer are asked for again.",
 			"Background name loading now also pauses in boss fights, Mythic+ keys, PvP matches and other places where the game limits addons. NPC names loaded there came back unreadable and stayed missing from search until a reload.",
 			"NPCs whose names All The Things itself loaded in those places are searchable again once you leave.",
-		},
-		{ "1.2.3",
-			"Fixed the highlighted result jumping back to the top of the list while you moved through it with the arrow keys or Tab. While names are still loading, the results refresh every few seconds; the highlight now stays on the same result, in the same spot, instead of resetting.",
 		},
 	},
 })

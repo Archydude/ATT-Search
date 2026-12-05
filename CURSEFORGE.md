@@ -49,7 +49,7 @@ Unofficial companion for All The Things, made with the ATT author's blessing. No
 2. Type 3 or more letters, or an ID.
 3. Arrow keys or Tab to move, **Enter** or click to show it in the list, **Shift+Enter** like Shift+click, **Esc** to close.
 
-**/atts <text>** searches right away. There's also a key binding.
+**/atts <text>** searches right away.
 
 ### Good to know
 - The cog at the end of the bar sets whether every item and quest name loads up front, and shows what's loading.
@@ -66,11 +66,11 @@ This addon was made with AI.
 
 ## B. Upload File form
 
-**File:** `dist\ATT-Search-1.4.3.zip`
+**File:** `dist\ATT-Search-1.4.4.zip`
 
 **Display name**
 ```
-ATT-Search 1.4.3
+ATT-Search 1.4.4
 ```
 
 **Release type:** `Release`
@@ -86,6 +86,9 @@ ATT-Search 1.4.3
 
 **Changelog** (paste only the newest part; paste older parts too if they never went up)
 ```markdown
+1.4.4
+- Removed the key binding to avoid a game bug that caused an `ADDON_ACTION_FORBIDDEN` error when scrolling through the Keybindings menu. Use `/atts` or click the search bar instead.
+
 1.4.3
 - Updated for Retail patch 12.1.7.
 

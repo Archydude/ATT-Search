@@ -1,5 +1,5 @@
 -- ATT-Search: Commands
--- Slash commands (also run by the options page), the key binding, and startup.
+-- Slash commands (also run by the options page) and startup.
 local _, ns = ...
 local ATT, Util, Index, SearchBar, Options, L = ns.ATT, ns.Util, ns.Index, ns.SearchBar, ns.Options, ns.L
 
@@ -7,13 +7,6 @@ local Commands = {}
 ns.Commands = Commands
 
 local INDEX_DELAY_SECONDS = 5
-
--- Key binding (Bindings.xml). These names are globals because WoW requires it.
-BINDING_HEADER_ATTSEARCH = L.BINDING_HEADER
-BINDING_NAME_ATTSEARCH_FOCUS = L.BINDING_FOCUS
-function ATTSearch_Focus()
-	SearchBar.Focus()
-end
 
 -- Slash commands -------------------------------------------------------------
 

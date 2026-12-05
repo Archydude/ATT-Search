@@ -1,5 +1,3 @@
+<!-- Left empty instead of removed so updating while WoW is running doesn't warn on /reload. -->
 <Bindings>
-	<Binding name="ATTSEARCH_FOCUS" header="ATTSEARCH" category="ADDONS">
-		ATTSearch_Focus()
-	</Binding>
 </Bindings>

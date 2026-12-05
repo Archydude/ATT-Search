@@ -19,7 +19,6 @@ Copy the `ATT-Search` folder to your game version's `World of Warcraft\<version>
 - `/atts lookups off` stops all background name loading (`/atts lookups on` turns it back on). Search still finds every name the game has already loaded.
 - `/atts status` shows what the background name loading is doing.
 - The cog at the end of the search bar, or `/atts options`, opens the options page (also under Options > AddOns > ATT-Search). It has everything the chat commands do: the three settings, Open search and Clear Cache buttons, and a live status.
-- Key binding: Options > Keybindings > AddOns > ATT-Search.
 
 ## Notes
 - The search index builds in the background a few seconds after login (the footer shows its progress). Names are saved, so after a /reload or relog the index is ready again in moments. `/atts clearcache` clears them.

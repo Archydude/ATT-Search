@@ -11,11 +11,9 @@ local _, ns = ...
 local L = setmetatable({}, { __index = function(_, key) return key end })
 ns.L = L
 
--- Search bar and key binding
+-- Search bar
 L.SEARCH_PLACEHOLDER = "Search All The Things by name or ID..."
 L.OPTIONS_BUTTON = "ATT-Search options"
-L.BINDING_HEADER = "ATT-Search"
-L.BINDING_FOCUS = "Focus the search bar"
 
 -- Results footer
 L.INDEXING_PROGRESS = "Indexing... %d names so far"
@@ -127,7 +125,7 @@ L.OPT_CLEAR = "Clear Cache"
 L.OPT_CLEAR_DESC = "Forgets the saved names and rebuilds the index. Names the game hasn't loaded have to be looked up again. (/atts clearcache)"
 L.OPT_CLEAR_CONFIRM = "Forget ATT-Search's saved names and rebuild the index?\n\nNames the game hasn't loaded will have to be looked up again."
 L.OPT_STATUS = "Status"
-L.OPT_FOOTER = "Key binding: Options > Keybindings > AddOns > ATT-Search. Type /atts <text> to search right away, or /atts help for all chat commands."
+L.OPT_FOOTER = "Type /atts <text> to search right away, or /atts help for all chat commands."
 L.OPT_QUESTS_WARNING ="TURNING THIS ON MIGHT AFFECT GAME PERFORMANCE. Quest names come from the server one by one, and the game uses the same server allowance for your quest log, quest objectives and All The Things' own quest names. ATT-Search asks for at most two a second, one at a time, and waits whenever the game or All The Things is loading quests, but the first full pass takes hours of play and can still slow down quest loading while it runs. Names are saved, so this mostly happens once."
 
 -- /atts quests, /atts lookups

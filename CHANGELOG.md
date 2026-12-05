@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.4.4
+- Removed the key binding to avoid a game bug that caused an `ADDON_ACTION_FORBIDDEN` error when scrolling through the Keybindings menu. Use `/atts` or click the search bar instead.
+
 ## 1.4.3
 - Updated for Retail patch 12.1.7.
 
